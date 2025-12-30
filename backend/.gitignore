@@ -1,0 +1,59 @@
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Runtime files
+pids/
+*.pid
+*.pid.lock
+
+# Environment variables
+.env
+.env.*
+
+# Build output
+dist/
+build/
+
+# Coverage and test output
+coverage/
+.nyc_output/
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Uploaded files / storage
+uploads/
+public/uploads/
+storage/
+
+# Databases
+*.sqlite3
+*.db
+*.sql
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs & editors
+.vscode/
+.idea/
+
+# Misc
+*.local
+.sass-cache
+
+# Optional framework files (if present)
+.next/
+
+# Lockfiles (if you prefer to ignore them)
+# package-lock.json
+# yarn.lock
